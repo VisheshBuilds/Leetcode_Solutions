@@ -541,4 +541,8 @@
 |  |
 | ------- |
 | [2753-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2753-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
+## Database
+|  |
+| ------- |
+| [1211-queries-quality-and-percentage](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1211-queries-quality-and-percentage) |
 <!---LeetCode Topics End-->
