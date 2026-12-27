@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0001-two-sum) |
+| [0051-n-queens](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0051-n-queens) |
 | [0064-minimum-path-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0064-minimum-path-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -396,6 +397,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0494-target-sum) |
@@ -562,4 +564,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
