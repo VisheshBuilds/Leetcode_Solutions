@@ -398,6 +398,7 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0052-n-queens-ii) |
 | [0113-path-sum-ii](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0494-target-sum) |
@@ -568,4 +569,5 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
