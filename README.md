@@ -19,6 +19,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0347-top-k-frequent-elements](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0373-find-k-pairs-with-smallest-sums) |
+| [0410-split-array-largest-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0410-split-array-largest-sum) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -419,6 +420,7 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0410-split-array-largest-sum) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0611-valid-triangle-number](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0658-find-k-closest-elements) |
@@ -492,6 +494,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0611-valid-triangle-number) |
 | [0630-course-schedule-iii](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0630-course-schedule-iii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -512,6 +515,7 @@
 | [0213-house-robber-ii](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0410-split-array-largest-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0410-split-array-largest-sum) |
 | [0494-target-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0747-min-cost-climbing-stairs](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0747-min-cost-climbing-stairs) |
@@ -558,6 +562,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0410-split-array-largest-sum) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2625-increment-submatrices-by-one](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2625-increment-submatrices-by-one) |
 | [3616-make-array-elements-equal-to-zero](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/3616-make-array-elements-equal-to-zero) |
