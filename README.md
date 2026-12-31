@@ -23,6 +23,7 @@
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0474-ones-and-zeroes](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0494-target-sum) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0611-valid-triangle-number](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0611-valid-triangle-number) |
@@ -132,6 +133,7 @@
 | [0257-binary-tree-paths](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0389-find-the-difference) |
+| [0474-ones-and-zeroes](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0474-ones-and-zeroes) |
 | [1006-vowel-spellchecker](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1006-vowel-spellchecker) |
 | [1264-maximum-number-of-words-you-can-type](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1264-maximum-number-of-words-you-can-type) |
 | [1302-delete-characters-to-make-fancy-string](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1302-delete-characters-to-make-fancy-string) |
@@ -516,6 +518,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0410-split-array-largest-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0410-split-array-largest-sum) |
+| [0474-ones-and-zeroes](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0747-min-cost-climbing-stairs](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0747-min-cost-climbing-stairs) |
@@ -610,4 +613,12 @@
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0474-ones-and-zeroes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0474-ones-and-zeroes) |
 <!---LeetCode Topics End-->
