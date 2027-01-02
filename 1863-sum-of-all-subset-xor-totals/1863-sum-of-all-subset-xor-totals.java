@@ -1,15 +1,11 @@
 class Solution {
     public int subsetXORSum(int[] nums) {
-        return helper(nums,0,0);
-    }
-    public int helper(int[] nums,int i,int num){
-        int n=nums.length;
-        if(i==n){
-            return num;
+        int or=0,n=nums.length;
+        for(int i=0;i<n;i++){
+            or |=nums[i];
         }
 
-        int nottake=helper(nums,i+1,num);
-        int take=helper(nums,i+1,num^nums[i]);
-        return nottake+take;
+        or =or<<n-1;
+        return or;
     }
 }
