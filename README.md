@@ -48,6 +48,7 @@
 | [1426-find-n-unique-integers-sum-up-to-zero](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1426-find-n-unique-integers-sum-up-to-zero) |
 | [1548-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1548-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1700-minimum-time-to-make-rope-colorful) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -207,6 +208,7 @@
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1642-water-bottles](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1642-water-bottles) |
 | [1817-calculate-money-in-leetcode-bank](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1817-calculate-money-in-leetcode-bank) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2288-count-operations-to-obtain-zero](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2288-count-operations-to-obtain-zero) |
@@ -223,6 +225,7 @@
 | [0342-power-of-four](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0389-find-the-difference) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [3676-smallest-number-with-all-set-bits](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/3676-smallest-number-with-all-set-bits) |
 ## Simulation
@@ -418,6 +421,7 @@
 | [0113-path-sum-ii](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0494-target-sum) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Binary Search
 |  |
 | ------- |
@@ -547,6 +551,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0062-unique-paths) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2324-find-triangular-sum-of-an-array) |
 ## Quickselect
 |  |
@@ -621,4 +626,8 @@
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0474-ones-and-zeroes) |
+## Enumeration
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
