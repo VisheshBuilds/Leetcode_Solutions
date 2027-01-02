@@ -49,6 +49,7 @@
 | [1548-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1548-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -227,6 +228,7 @@
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1930-unique-length-3-palindromic-subsequences) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [3676-smallest-number-with-all-set-bits](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/3676-smallest-number-with-all-set-bits) |
 ## Simulation
 |  |
@@ -425,6 +427,7 @@
 | [0257-binary-tree-paths](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/0494-target-sum) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 ## Binary Search
 |  |
 | ------- |
@@ -634,6 +637,7 @@
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/VisheshBuilds/Leetcode_Solutions/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 ## DP on Trees
 |  |
 | ------- |
